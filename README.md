@@ -2,27 +2,16 @@
 
 ### Hi, I’m **Arif Darmawan**  
 
-🚀 **Geophysicist | Software Developer | Open-Source Enthusiast**
-
 Computational geophysics enthusiast developing tools for data processing, modeling, and inversion—where subsurface science meets code.
 
 ---
 
 ### 🔬 What I Do
-- 🌋 Design and implement **computational geophysics workflows**, from raw data processing to modeling and inversion.
-- 🔧 Develop and contribute to **open-source tools** across multiple methods, including  
-  **MT, TDEM, Gravity, Magnetic, Seismology, HVSR, SPAC, and Ambient Noise Tomography (ANT)**.
-- 💡 Bridge **geophysics and software engineering**, with a strong focus on **Python and C++**.
-- 🤝 Open to **collaboration, discussion, and knowledge sharing** in geophysics and scientific computing.
-
----
-
-### 💬 Let’s Connect!
-- 🌐 Website: https://www.arifdarmawan.com
-- 📧 Email: arif.darmawan29@gmail.com  
-- 𝕏 X: <https://x.com/arifdarmawan___>
-- 🧵 Threads: <https://www.threads.net/@arifdarmawan___>
-- 💼 LinkedIn: https://linkedin.com/in/arifdarmawan
+- 🌋 Build **computational geophysics workflows** for data processing, modeling, and inversion.
+- 🔧 Create and contribute to **open-source geophysical tools** (MT, TDEM, Gravity, Magnetic, Seismology, HVSR, SPAC, ANT).
+- 💡 Combine **geophysics and software engineering** using **Python and C++**.
+- 🤝 Actively engage in **collaboration and knowledge sharing** within the geophysics community.
+- 🧑‍💼 Open for **freelance and consulting geophysics work**.
 
 ---
 
